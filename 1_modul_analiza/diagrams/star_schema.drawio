@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Star" id="Star">
+    <mxGraphModel dx="1305" dy="1135" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dim_date" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_DATE&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;date_key NUMBER(8)&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;full_date DATE&lt;br&gt;day_of_month NUMBER(2)&lt;br&gt;day_of_week NUMBER(1)&lt;br&gt;is_weekend NUMBER(1)&lt;br&gt;week_of_year NUMBER(2)&lt;br&gt;month_number NUMBER(2)&lt;br&gt;month_key VARCHAR2(7)&lt;br&gt;quarter_number NUMBER(1)&lt;br&gt;quarter_key VARCHAR2(7)&lt;br&gt;calendar_year NUMBER(4)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="280" width="260" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_location" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_LOCATION&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;location_key NUMBER&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;location_oltp_id NUMBER&lt;br&gt;location_name VARCHAR2(100)&lt;br&gt;address VARCHAR2(200)&lt;br&gt;latitude NUMBER(9,6)&lt;br&gt;longitude NUMBER(9,6)&lt;br&gt;city_oltp_id NUMBER&lt;br&gt;city_name VARCHAR2(60)&lt;br&gt;country_name VARCHAR2(60)&lt;br&gt;country_iso_code CHAR(2)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="266" width="260" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_team" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_TEAM&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;team_key NUMBER&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;team_oltp_id NUMBER&lt;br&gt;team_name VARCHAR2(50)&lt;br&gt;member_count NUMBER&lt;br&gt;size_band VARCHAR2(10)&lt;br&gt;created_date DATE&lt;/p&gt;" vertex="1">
+          <mxGeometry height="182" width="260" x="500" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_difficulty" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_DIFFICULTY&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;difficulty_key NUMBER&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;difficulty_oltp_id NUMBER&lt;br&gt;level_name VARCHAR2(20)&lt;br&gt;base_points NUMBER&lt;/p&gt;" vertex="1">
+          <mxGeometry height="140" width="260" x="500" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_event" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_EVENT&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;event_key NUMBER&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;event_oltp_id NUMBER&lt;br&gt;event_name VARCHAR2(100)&lt;br&gt;start_time TIMESTAMP&lt;br&gt;end_time TIMESTAMP&lt;br&gt;duration_hours NUMBER(5,2)&lt;br&gt;is_night_event NUMBER(1)&lt;br&gt;registered_teams NUMBER&lt;br&gt;question_count NUMBER&lt;/p&gt;" vertex="1">
+          <mxGeometry height="245" width="260" x="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="dim_question" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#dae8fc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIM_QUESTION&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;question_key NUMBER&lt;/u&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;question_oltp_id NUMBER&lt;br&gt;question_text VARCHAR2(1000)&lt;br&gt;category_name VARCHAR2(50)&lt;br&gt;hint_count NUMBER&lt;br&gt;is_chained NUMBER(1)&lt;/p&gt;" vertex="1">
+          <mxGeometry height="182" width="260" x="1000" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="fact" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=0;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#fff2cc;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;FACT_ANSWERS&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;i&gt;date_key&lt;/i&gt;&lt;br&gt;&lt;i&gt;team_key&lt;/i&gt;&lt;br&gt;&lt;i&gt;event_key&lt;/i&gt;&lt;br&gt;&lt;i&gt;question_key&lt;/i&gt;&lt;br&gt;&lt;i&gt;location_key&lt;/i&gt;&lt;br&gt;&lt;i&gt;difficulty_key&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;is_correct&lt;br&gt;points_awarded&lt;br&gt;hints_used&lt;br&gt;points_deducted&lt;br&gt;net_points&lt;/p&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;loaded_at&lt;/p&gt;" vertex="1">
+          <mxGeometry height="300" width="260" x="500" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_date" value="date_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_location" value="location_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_team" value="team_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_difficulty" value="difficulty_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_event" value="event_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="fact" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERmandOne;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="dim_question" value="question_key">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

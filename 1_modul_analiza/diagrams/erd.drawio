@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36">
+  <diagram name="ERD" id="ERD">
+    <mxGraphModel dx="1059" dy="1301" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="role" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ROLE&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;role_id&lt;/u&gt;&lt;br&gt;role_name&lt;/p&gt;" vertex="1">
+          <mxGeometry height="86" width="230" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;USER&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;user_id&lt;/u&gt;&lt;br&gt;username&lt;br&gt;email&lt;br&gt;password_hash&lt;br&gt;registered_at&lt;br&gt;team_joined_at&lt;/p&gt;" vertex="1">
+          <mxGeometry height="170" width="230" x="380" as="geometry" />
+        </mxCell>
+        <mxCell id="team" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;TEAM&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;team_id&lt;/u&gt;&lt;br&gt;team_name&lt;br&gt;created_at&lt;/p&gt;" vertex="1">
+          <mxGeometry height="107" width="230" x="380" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="event" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;EVENT&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;event_id&lt;/u&gt;&lt;br&gt;event_name&lt;br&gt;description&lt;br&gt;start_time&lt;br&gt;end_time&lt;/p&gt;" vertex="1">
+          <mxGeometry height="149" width="230" x="960" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="hint" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;HINT&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;hint_id&lt;/u&gt;&lt;br&gt;hint_text&lt;br&gt;penalty_percent&lt;/p&gt;" vertex="1">
+          <mxGeometry height="107" width="230" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="question" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;QUESTION&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;question_id&lt;/u&gt;&lt;br&gt;question_text&lt;br&gt;correct_answer&lt;/p&gt;" vertex="1">
+          <mxGeometry height="107" width="230" x="560" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="difficulty" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;DIFFICULTY_LEVEL&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;difficulty_id&lt;/u&gt;&lt;br&gt;level_name&lt;br&gt;base_points&lt;/p&gt;" vertex="1">
+          <mxGeometry height="107" width="230" x="1100" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="category" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CATEGORY&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;category_id&lt;/u&gt;&lt;br&gt;category_name&lt;/p&gt;" vertex="1">
+          <mxGeometry height="86" width="230" x="1100" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="location" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;LOCATION&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;location_id&lt;/u&gt;&lt;br&gt;location_name&lt;br&gt;address&lt;br&gt;latitude&lt;br&gt;longitude&lt;/p&gt;" vertex="1">
+          <mxGeometry height="149" width="230" x="560" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="city" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CITY&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;city_id&lt;/u&gt;&lt;br&gt;city_name&lt;/p&gt;" vertex="1">
+          <mxGeometry height="86" width="230" x="960" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="country" parent="1" style="verticalAlign=top;align=left;overflow=fill;fontSize=13;fontFamily=Helvetica;html=1;rounded=1;shadow=0;labelBackgroundColor=none;strokeWidth=1;fillColor=#ffffff;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;COUNTRY&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px;line-height:1.5;&quot;&gt;&lt;u&gt;country_id&lt;/u&gt;&lt;br&gt;country_name&lt;br&gt;iso_code&lt;/p&gt;" vertex="1">
+          <mxGeometry height="107" width="230" x="1300" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="role" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="user" value="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="team" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="user" value="is member of">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="team" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="event" value="participates in">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="team" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="question" value="answers">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="team" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERzeroToMany;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="hint" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="event" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="question" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="difficulty" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="question" value="classifies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="category" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="question" value="groups">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="location" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="question" value="hosts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="question" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="hint" value="has">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="city" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="location" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="country" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;endSize=12;startSize=12;labelBackgroundColor=#ffffff;" target="city" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

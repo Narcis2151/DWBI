@@ -49,7 +49,7 @@ SELECT owner, dimension_name, invalid, compile_state
  WHERE owner = 'TREASURE_DW';
 
 BEGIN
-    DBMS_DIMENSION.VALIDATE_DIMENSION('TREASURE_DW.TIME_DIM', FALSE, TRUE, 'TIME_DIM_CHECK');
+    DBMS_DIMENSION.VALIDATE_DIMENSION('treasure_dw.time_dim', FALSE, TRUE, 'idddd');
 END;
 /
 

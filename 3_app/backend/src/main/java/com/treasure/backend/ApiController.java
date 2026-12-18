@@ -114,9 +114,8 @@ public class ApiController {
         List<Map<String, Object>> hints = jdbc.queryForList("SELECT df.level_name, CASE WHEN f.hints_used > 0 THEN 'WITH HINTS' ELSE 'NO HINTS' END AS hint_group, COUNT(*) AS total_answers, ROUND(100 * AVG(f.is_correct), 2) AS correct_rate FROM treasure_dw.fact_answers f JOIN treasure_dw.dim_difficulty df ON df.difficulty_key = f.difficulty_key GROUP BY df.level_name, df.base_points, CASE WHEN f.hints_used > 0 THEN 'WITH HINTS' ELSE 'NO HINTS' END ORDER BY df.base_points, hint_group");
         List<Map<String, Object>> teams = jdbc.queryForList("SELECT team_name, net_points FROM (SELECT t.team_name, SUM(f.net_points) AS net_points, RANK() OVER (ORDER BY SUM(f.net_points) DESC) AS team_rank FROM treasure_dw.fact_answers f JOIN treasure_dw.dim_team t ON t.team_key = f.team_key GROUP BY t.team_key, t.team_name) WHERE team_rank <= 5 ORDER BY team_rank");
         List<Map<String, Object>> teamsize = jdbc.queryForList("SELECT t.size_band, COUNT(DISTINCT f.team_key || '-' || f.event_key) AS participations FROM treasure_dw.fact_answers f JOIN treasure_dw.dim_team t ON t.team_key = f.team_key GROUP BY t.size_band ORDER BY CASE t.size_band WHEN 'SOLO' THEN 1 WHEN 'SMALL' THEN 2 ELSE 3 END");
-        Map<String, Object> summary = jdbc.queryForMap("SELECT (SELECT COUNT(*) FROM treasure_dw.fact_answers) AS total_answers, (SELECT COUNT(*) FROM treasure_dw.dim_team) AS team_count, (SELECT COUNT(*) FROM treasure_dw.dim_event) AS event_count, ROUND(100 * AVG(is_correct), 2) AS correct_rate FROM treasure_dw.fact_answers");
 
-        return Map.of("monthly", monthly, "category", category, "hints", hints, "teams", teams, "teamsize", teamsize, "summary", summary);
+        return Map.of("monthly", monthly, "category", category, "hints", hints, "teams", teams, "teamsize", teamsize);
     }
 
     private Integer toInt(Object value) {

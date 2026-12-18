@@ -4,6 +4,7 @@ CREATE OR REPLACE PROCEDURE treasure_dw.run_etl AS
     v_start_date DATE := DATE '2024-01-01';
     v_end_date DATE := DATE '2027-12-31';
 BEGIN
+    delete from treasure_dw.dim_date;
     FOR i IN 0 .. (v_end_date - v_start_date) LOOP
         INSERT INTO treasure_dw.dim_date (date_key, full_date, day_of_month, day_of_week, is_weekend,
                                           month_number, month_key,
