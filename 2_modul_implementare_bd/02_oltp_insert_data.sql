@@ -237,5 +237,3 @@ VALUES (5, 11, 'Wrong answer', 'N', TIMESTAMP '2026-09-19 11:05:00', 0);
 INSERT INTO treasure_oltp.team_answers (team_id, question_id, given_answer, is_correct, answered_at, points_awarded)
 VALUES (5, 12, 'Answer 12', 'Y', TIMESTAMP '2026-09-19 15:10:00', 250);
 
-
-COMMIT;

@@ -1,10 +1,8 @@
 CREATE BITMAP INDEX treasure_dw.bix_fact_answers_difficulty
-    ON treasure_dw.fact_answers (difficulty_key)
-    LOCAL;
+    ON treasure_dw.fact_answers (difficulty_key);
 
 CREATE BITMAP INDEX treasure_dw.bix_fact_answers_correct
-    ON treasure_dw.fact_answers (is_correct)
-    LOCAL;
+    ON treasure_dw.fact_answers (is_correct);
 
 
 EXPLAIN PLAN FOR
