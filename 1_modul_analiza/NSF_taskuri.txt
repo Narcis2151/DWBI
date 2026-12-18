@@ -1,0 +1,37 @@
+Componenta echipa:
+- Fanica Narcis-Alexandru
+- Marin Daniel-Florin
+- Baboi Sabin-Gabriel
+
+Task-uri:
+Modul Analiza
+
+1.Descriere model - Narcis
+2. Diagrame OLTP - Florin
+3. Diagrama stea DW - Narcis
+4. Descriere campuri necesare DW si mod de populare - Sabin
+5. Identificare constrangeri DW - Florin
+6. Identificare indecsi DW - Narcis
+7. Identificare obiectelor de tip dimensiune - Sabin
+8. Identificare tabele ce vor fi partitionate - Florin
+9. Cerere SQL complexa si tehnica de optimizare - Narcis
+10. Formulare a 5 cereri specifice DW - Florin,Narcis,Sabin
+
+Modul Implementare BD
+
+1. Crearea bazei de date OLTP - Florin
+2. Popularea baze de date OLTP - Florin,Narcis
+3. Crearea bazei de date depozit - Sabin
+4. Popularea bazei de date depozit ETL - Narcis,Sabin
+5. Definirea constrangerilor - Florin
+6. Definirea indecsilor - Narcis
+7. Definirea obiectelor de tip dimensiune - Narcis
+8. Definirea partitiilor - Sabin
+9. Optimizarea cererii SQL - Narcis,Sabin
+10. Crearea rapoartelor - Florin,Narcis
+
+Modul Aplicatie
+
+1. Introducere date in BD - Sabin
+2. Propagare modificari in DW - Florin,Narcis
+3. Grafice pe baza cererilor - Sabin
